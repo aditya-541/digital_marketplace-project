@@ -1,3 +1,118 @@
+DigiMarket - Digital Product Marketplace
+
+A modern digital marketplace platform built with React, Supabase, and Tailwind CSS where users can buy and sell digital products.
+
+## Features
+
+- 🔐 User authentication
+- 🛍️ Product listing and management
+- 🛒 Shopping cart functionality
+- 💳 Secure checkout process
+- 📊 Sales analytics for sellers
+- 🔍 Product search and filtering
+- 📱 Responsive design
+- ⬇️ Secure file downloads
+- 📈 Real-time sales tracking
+- ✨ Modern UI with animations
+
+## Technologies Used
+
+- **Frontend:** React.js
+- **Backend & Auth:** Supabase
+- **Styling:** Tailwind CSS
+- **Icons:** Lucide React
+- **File Storage:** Supabase Storage
+- **Database:** PostgreSQL (via Supabase)
+
+## Prerequisites
+
+- Node.js (version 14 or higher)
+- npm or yarn
+- Supabase account
+
+## Getting Started
+
+1. Clone the repository:
+```bash
+git clone https://github.com/yourusername/digital_marketplace-project.git
+```
+
+2. Install dependencies:
+```bash
+cd digital_marketplace-project
+npm install
+```
+
+3. Create a `.env` file in the root directory:
+```env
+REACT_APP_SUPABASE_URL=your_supabase_url
+REACT_APP_SUPABASE_ANON_KEY=your_supabase_anon_key
+```
+
+4. Start the development server:
+```bash
+npm start
+```
+
+## Database Schema
+
+### Products Table
+- id (uuid)
+- title (string)
+- description (text)
+- price (decimal)
+- category (string)
+- file_url (string)
+- image_url (string)
+- seller_id (uuid)
+- seller_email (string)
+- sales (integer)
+- created_at (timestamp)
+
+### Purchases Table
+- id (uuid)
+- user_id (uuid)
+- product_id (uuid)
+- price_paid (decimal)
+- created_at (timestamp)
+
+## Environment Variables
+
+Create a `.env` file with the following variables:
+
+```env
+REACT_APP_SUPABASE_URL=your_supabase_url
+REACT_APP_SUPABASE_ANON_KEY=your_supabase_anon_key
+```
+
+## Future Improvements
+
+- [ ] Implement payment gateway integration
+- [ ] Add product reviews and ratings
+- [ ] Enable social sharing
+- [ ] Add advanced analytics dashboard
+- [ ] Implement email notifications
+- [ ] Add product categories management
+- [ ] Enable bulk uploads for sellers
+
+## Contributing
+
+1. Fork the repository
+2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details
+
+## Acknowledgments
+
+- Supabase for the amazing backend service
+- Tailwind CSS for the utility-first CSS framework
+- Lucide React for the beautiful icons
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
