@@ -4,16 +4,16 @@ A modern digital marketplace platform built with React, Supabase, and Tailwind C
 
 ## Features
 
-- 🔐 User authentication
-- 🛍️ Product listing and management
-- 🛒 Shopping cart functionality
-- 💳 Secure checkout process
-- 📊 Sales analytics for sellers
-- 🔍 Product search and filtering
-- 📱 Responsive design
-- ⬇️ Secure file downloads
-- 📈 Real-time sales tracking
-- ✨ Modern UI with animations
+-  User authentication
+-  Product listing and management
+-  Shopping cart functionality
+-  Secure checkout process
+-  Sales analytics for sellers
+-  Product search and filtering
+-  Responsive design
+-  Secure file downloads
+-  Real-time sales tracking
+-  Modern UI with animations
 
 ## Technologies Used
 
